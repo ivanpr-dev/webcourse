@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Естетика | Найкрасивіший сайт</title>
+  <meta name="description" content="Галерея естетики: мінімалізм, скло, градієнти та плавні анімації.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>Естетика</h1>
+          <small>Де дизайн дихає</small>
+        </div>
+      </a>
+      <nav class="links">
+        <a class="link" href="#features">Можливості</a>
+        <a class="link" href="#gallery">Галерея</a>
+        <a class="link" href="#about">Про нас</a>
+        <button id="themeToggle" class="toggle" aria-label="Перемкнути тему">
+          <span class="dot"></span><span>Світла/Темна</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg">
+        <div class="orb o1"></div>
+        <div class="orb o2"></div>
+      </div>
+      <div class="wrap hero-grid">
+        <div class="hero-card">
+          <div class="kicker">Сайт, який відчувається</div>
+          <h2 class="title">Краса — це тиша між деталями</h2>
+          <p class="subtitle">Мінімальна складність, максимальна глибина. Градієнти, скло, плавність і типографіка працюють разом, щоб сказати «вау».</p>
+          <a class="cta" href="#gallery"><span class="pulse"></span> Переглянути галерею</a>
+        </div>
+        <div class="preview parallax" id="preview">
+          <!-- шари для паралаксу -->
+          <div class="layer" data-depth="0.02" style="position:absolute; inset:20px; border-radius:14px; border:1px dashed var(--border)"></div>
+          <div class="layer" data-depth="0.06" style="position:absolute; left:14%; top:18%; width:140px; height:140px; border-radius:24px; background: radial-gradient(circle at 30% 30%, var(--primary), var(--accent)); opacity:0.9;"></div>
+          <div class="layer" data-depth="0.10" style="position:absolute; right:12%; bottom:16%; width:120px; height:120px; border-radius:22px; background: conic-gradient(from 210deg, var(--accent), var(--primary)); opacity:0.85;"></div>
+          <div class="layer" data-depth="0.14" style="position:absolute; left:8%; bottom:12%; width:220px; height:60px; border-radius:16px; background: linear-gradient(135deg, var(--primary), var(--accent)); filter: blur(2px); opacity:0.7;"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <h3 class="section-title">Можливості</h3>
+        <p class="section-sub">Кожен елемент дихає — стримані рухи, живі світлові акценти та шляхетні матеріали.</p>
+        <div class="grid-3">
+          <div class="card">
+            <div class="badge">Анімація</div>
+            <div class="feat"><div class="icon"></div>
+              <div>
+                <h4>Плавність понад усе</h4>
+                <p>М’які переходи, пульсації та вертикальний дрейф створюють відчуття глибини без перевантаження.</p>
+              </div>
+            </div>
+            <div class="feat"><div class="icon"></div>
+              <div>
+                <h4>Тактильна графіка</h4>
+                <p>Скломорфізм і акуратні тіні додають повітря та текстуру, зберігаючи чистоту композиції.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="badge">Колір</div>
+            <div class="feat"><div class="icon"></div>
+              <div>
+                <h4>Градієнти з характером</h4>
+                <p>Поєднання холодного синього та теплого фіолетового — баланс спокою й енергії.</p>
+              </div>
+            </div>
+            <div class="feat"><div class="icon"></div>
+              <div>
+                <h4>Динамічний фон</h4>
+                <p>Радіальні плями світла та конусні заливки створюють живу сценографію, як у галереї.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="badge">Тема</div>
+            <div class="feat"><div class="icon"></div>
+              <div>
+                <h4>Світла/Темна</h4>
+                <p>Перемикання теми без перезавантаження сторінки, з акуратними змінами контрастів.</p>
+              </div>
+            </div>
+            <div class="feat"><div class="icon"></div>
+              <div>
+                <h4>Типографіка</h4>
+                <p>Playfair Display для заголовків, Inter для тексту — ясність, ритм, виразність.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="wrap">
+        <h3 class="section-title">Галерея</h3>
+        <p class="section-sub">Набір плиток для образів, проєктів і настроїв. Просто заміни фони на свої.</p>
+        <div class="gallery">
+          <div class="tile" style="background-image:url('https://images.unsplash.com/photo-1517816743773-6e0fd518b4a6?q=80&w=1200&auto=format&fit=crop');"><span>Нічна геометрія</span></div>
+          <div class="tile" style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop');"><span>М’який світанок</span></div>
+          <div class="tile" style="background-image:url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=1200&auto=format&fit=crop');"><span>Скло і світло</span></div>
+          <div class="tile" style="background-image:url('https://images.unsplash.com/photo-1482192596544-9eb780fc7f66?q=80&w=1200&auto=format&fit=crop');"><span>Сміливий контраст</span></div>
+          <div class="tile" style="background-image:url('https://images.unsplash.com/photo-1470100961233-6c7586b0f6fc?q=80&w=1200&auto=format&fit=crop');"><span>Міська тиша</span></div>
+          <div class="tile" style="background-image:url('https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?q=80&w=1200&auto=format&fit=crop');"><span>Сфера уваги</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <h3 class="section-title">Про нас</h3>
+        <p class="section-sub">Ми віримо, що краса — це дисциплі
